@@ -1,0 +1,26 @@
+﻿<Window x:Class="Osebni_dnevnik.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Osebni_dnevnik"
+        mc:Ignorable="d"
+        Title="osebni dnevnik" Height="600" Width="800">
+    <Grid>
+        <ListView Name="lvDnevnik" Margin="10,10,10,200" >
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Datum" Width="120" DisplayMemberBinding="{Binding Datum}"/>
+                    <GridViewColumn Header="Naslov" Width="400" DisplayMemberBinding="{Binding Naslov}"/>
+                    <GridViewColumn Header="Vsebina" Width="400" DisplayMemberBinding="{Binding Vsebina}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <Button x:Name="btnDodaj" Content="Dodaj " Width="250" Height="50" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="540,0,0,127" Click="btnDodaj_Click"/>
+        <TextBox x:Name="txtNaslov" Width="299" Height="50" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="150,0,0,127"/>
+        <TextBox x:Name="txtVsebina" Width="299" Height="50" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="150,0,0,54"/>
+        <Label Content="Naslov" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="94,0,0,139"/>
+        <Label Content="Vsebina" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="94,0,0,66"/>
+    </Grid>
+</Window>

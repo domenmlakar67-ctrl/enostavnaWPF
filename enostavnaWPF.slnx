@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="enostavnaWPF/enostavnaWPF.csproj" />
+  <Project Path="Osebni_dnevnik/Osebni_dnevnik.csproj" />
+  <Project Path="UpravljanjeZaposlenih/UpravljanjeZaposlenih.csproj" />
+</Solution>
